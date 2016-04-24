@@ -1,5 +1,3 @@
-## Quick Start
-
 ### 0) get snorkel running
 
     git clone https://github.com/logv/snorkel
