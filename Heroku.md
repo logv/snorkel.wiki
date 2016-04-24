@@ -1,7 +1,5 @@
 ## Heroku Support
 
-(thanks @rameshvk)
-
 1. create an app (`heroku apps:create snorkelista`, for example)
 2. set environment variables on heroku for the app:
   1. `heroku config:add MONGOHQ\_URL=mongodb://user:pwd@host:port/db`
