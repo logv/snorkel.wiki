@@ -2,7 +2,7 @@
 
 Installation:
 
-* [[Installing|QuickStart]]
+* [[QuickStart|QuickStart]]
 
 * [[Heroku|Heroku]]
 
