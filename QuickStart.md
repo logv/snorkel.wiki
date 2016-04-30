@@ -1,8 +1,8 @@
-### -1) Pick your backend and use case
+### -1) pick your backend and use case
 
 If you are using snorkel for exploring already existing datasets and tables, use the `mongo_raw` adapter or the `postgres_raw` adapter by setting them in config.js under the backend.driver key.
 
-If you are using snorkel for instrumentation collection and analysis, use the `mongo` or `postgres_json` backend adapters
+If you are using snorkel for instrumentation collection and analysis, use the `mongo` or `postgres_json` backend adapters. 
 
 See [[Backends|Backends]] for more info on DB support for snorkel
 
