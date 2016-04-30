@@ -1,7 +1,17 @@
+### -1) Pick your backend and use case
+
+If you are using snorkel for exploring already existing datasets and tables, use the `mongo_raw` adapter or the `postgres_raw` adapter by setting them in config.js under the backend.driver key.
+
+If you are using snorkel for instrumentation collection and analysis, use the `mongo` or `postgres_json` backend adapters
+
+See [[Backends|Backends]] for more info on DB support for snorkel
+
+
+
 ### 0) get snorkel running
 
     git clone https://github.com/logv/snorkel
-    # install node (>= 0.8) and mongo-db (>= 2.2)
+    # install node (>= 0.8) and mongo-db (>= 2.2) or postgres (>= 9.4)
 
     # get the code and dependencies for snorkel
     cd snorkel/snorkel
@@ -24,7 +34,7 @@
     # start in development mode
     ENV=local/my_dev_env nodemon app.js
 
-### 1) put your data in snorkel
+### 1) put your data in snorkel (OPTIONAL)
 
     $.post("/data/import", {
       dataset: "mysql",
@@ -51,9 +61,10 @@
         }
       ])});
 
-### 2) know your data
+### 2) explore your data
 
-open http://localhost:3000 in your browser and get started
+open http://localhost:3000 in your browser and get started. You'll have to sign in first, then you will be brought to your list of datasets.
+
 
 ### 3) expand your data
 
