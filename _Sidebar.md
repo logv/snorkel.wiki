@@ -10,6 +10,6 @@ Installation:
 
 Usage:
 
-* [[Schema Design|DataScheme]]
+* [[Schema Design|Datasets]]
 
 * [[Usage Guide|Guide]]
