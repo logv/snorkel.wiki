@@ -1,5 +1,5 @@
 
-Usage Guide (for people use the snorkel UI for analysis)
+Usage Guide (for people using the snorkel UI for analysis)
 
 * [[Query Sidebar|Sidebar]]
 * [[Views|Views]]
