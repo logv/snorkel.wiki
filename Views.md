@@ -1,8 +1,8 @@
 ## Views
 
-In analytics applications, many queries are of the form: `SELECT METRIC(COL_1), METRIC(COL_2) FROM <dataset> GROUP BY DIM_1, DIM_2, DIM_3 WHERE <filter1> AND <filter2> AND <filter3>` or have similarities with that query.
+In snorkel (and many analytics applications), many queries are of the form: `SELECT <aggregations> FROM <dataset> GROUP BY <groupings> WHERE <filter>` or have similarities with that query.
 
-The main query types that snorkel uses are table queries, time series queries, histogram queries and raw sample queries. All the views are based off these 4 simple queries, as each "view" is a visualization + query type on the underlying data. Sharing the inputs between queries and being able to jump between views inside a dataset while sharing the same query parameters is vital to quick and iterative analysis. 
+The main query types that snorkel uses are table queries (group by string), time series queries (group by time), histogram queries (group by integer) and raw sample queries (no grouping at all). All the views in snorkel are based off these 4 simple queries, as each "view" is a visualization + query type on the underlying data. Sharing the inputs between queries and being able to jump between views inside a dataset while sharing the same query parameters is vital to quick and iterative analysis. 
 
 For example, if you select a GROUP BY in a Time Series view, that GROUP BY will be retained when you switch to any other view that uses GROUP BY. As a premise, snorkel tries to keep the query parameters overlapping between views as much as possible.
 
