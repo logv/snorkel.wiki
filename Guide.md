@@ -1,3 +1,5 @@
+* [[Installation|QuickStart]]
+* [[Backends|Backends]]
 * [[Datasets|Datasets]]
 * [[Query Sidebar|Sidebar]]
 * [[Views|Views]]
