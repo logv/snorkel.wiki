@@ -12,4 +12,4 @@ Usage:
 
 * [[Schema Design|DataScheme]]
 
-* [[Views|Views]]
+* [[Usage Guide|Guide]]
