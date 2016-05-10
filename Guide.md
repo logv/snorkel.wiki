@@ -1,6 +1,7 @@
 
 Usage Guide (for people using the snorkel UI for analysis)
 
+* [[Basics|Basics]]
 * [[Query Sidebar|Sidebar]]
 * [[Views|Views]]
 * [[Advanced|AdvancedViews]]
