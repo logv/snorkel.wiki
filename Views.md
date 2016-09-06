@@ -13,21 +13,16 @@ For more details on what the various controls in the sidebar do, check the [[Sid
 
 ### Table 
 
-![Table View](https://raw.githubusercontent.com/logv/snorkel/master/snorkel/app/static/images/screens/882570_10200883042702002_321476546_o.jpg)
-
 The table view displays rows of aggregate results. It is the equivalent of the standard SQL query outlined in the intro. In the screenshot above, a comparison query against 1 day ago is being displayed (see the comparison section for more details about comparison queries) 
 
 ### Time Series
-
-![Time View](https://raw.githubusercontent.com/logv/snorkel/master/snorkel/app/static/images/screens/1271923_10201979227825945_1219996217_o.jpg)
 
 A time series is a line graph that is keyed on the "time" field of a dataset. Snorkel will attempt to guess the appropriate time field, but you can always provide your own through the UI. 
 
 ### Distribution
 
-![Dist View](https://raw.githubusercontent.com/logv/snorkel/master/snorkel/app/static/images/screens/901791_10200921066332569_292325925_o.jpg)
 
-The distribution query shows you the full distribution of a metric for a population. In the above screenshot, the query being shown is a comparison query against itself from a previous time period - notice how it highlights the similarity between distributions. 
+The distribution query shows you the full distribution of a metric for a population. 
 
 ### Samples
 
@@ -43,7 +38,3 @@ Comparisons are a powerful way of looking at and comparing data. They can be use
 
 
 Snorkel supports the above 4 views, as well as several others, including: bar graphs, stacked area, grouped distributions, scatter plots and drilldowns.
-
-![Scatter Plot](https://raw.githubusercontent.com/logv/snorkel/master/snorkel/app/static/images/screens/903010_10200906789335653_1345778720_o.jpg)
-
-![Grouped Distribution](https://raw.githubusercontent.com/logv/snorkel/master/snorkel/app/static/images/screens/1073143_10202332176969453_950827362_o.jpg)
