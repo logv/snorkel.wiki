@@ -1,3 +1,8 @@
+NOTE: THESE INSTRUCTIONS ARE FOR CUSTOM SETUPS OF SNORKEL. IF YOU WANT AN EASY TO USE SELF CONTAINED SOLUTION, [CHECK OUT THE INSTRUCTIONS HERE]( http://logv.org/setup.html )
+
+
+
+
 ### -1) pick your backend and use case
 
 If you are using snorkel for exploring already existing datasets and tables, use the `mongo_raw` adapter or the `postgres_raw` adapter by setting them in config.js under the backend.driver key.
