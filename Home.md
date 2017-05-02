@@ -6,6 +6,7 @@ Welcome to the snorkel wiki - where you'll find info about installing and runnin
 * [Datasets & Schemas](wiki/Datasets)
 * [Viewing your data](wiki/Views)
 * [Per Dataset Configuration](wiki/DatasetConfig)
+* [Permissions](wiki/Permissions)
 
 
 ### TO BE FILLED OUT
