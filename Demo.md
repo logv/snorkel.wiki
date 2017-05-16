@@ -4,6 +4,7 @@ A demo instance of snorkel is available at http://snorkel.logv.org with username
 
 If you are looking for more datasets to play with, please get in touch to access an instance that has more live datasets, with sizes ranging from 50K - 10M samples.
 
-## Interesting Demo Queries
+## Quick Install
 
-To be filled out. 
+Snorkel is available as a standalone package with an integrated backend and frontend. Just download and run it. 
+[See the installation instructions here](http://logv.org/setup.html)
