@@ -8,8 +8,6 @@ By default, snorkel supports mongodb - a NoSQL style database, but can be
 adjusted to run on [postgres](http://postgresql.org) (with or without JSONB
 columns) and [sybil](http://github.com/logv/sybil). 
 
-More backend support is planned in the future, using an ORM library (probably sequelize)
-
 ### MongoDB support
 
 Snorkel has two drivers for mongoDB: `mongo` (which reads & writes snorkel style data schemas) and `mongo_raw`, which reads (but doesn't write) any mongo collection. Use `mongo_raw` if you already have an existing DB that you want to query and visualize, but keep in mind that all samples need a timestamp! if a sample doesn't have a time field, it won't be picked up by snorkel
