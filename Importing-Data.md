@@ -1,11 +1,5 @@
 # Importing Data
 
-## One Time
-
-### CSV
-
-In snorkel's dataset UI, an "upload CSV" button exists. Notice that there **Must** be a time field for snorkel to work properly, so if your CSV does not have any column that represents a timestamp (in seconds since the epoch), snorkel will not be able to query the data properly. 
-
 ## Continuous Data
 
 ### HTTP
