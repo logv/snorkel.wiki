@@ -4,9 +4,9 @@ integer, snorkel can run queries against it (snorkel just needs to be shown how)
 
 ## Supported backends
 
-By default, snorkel supports mongodb - a NoSQL style database, but can be
+By default, snorkel supports [sybil](http://github.com/logv/sybil) - a NoSQL style OLAP, but can be
 adjusted to run on [postgres](http://postgresql.org) (with or without JSONB
-columns) and [sybil](http://github.com/logv/sybil). 
+columns) and [mongo](http://mongodb.com). 
 
 ### MongoDB support
 
