@@ -19,7 +19,7 @@ Snorkel also has two drivers for postgres. The first driver, `postgres` makes us
 
 ### Sybil support
 
-Sybil is a custom backend written for speed of reading / querying, at the cost of write speed. To use sybil, install sybil from [its github repo](http://github.com/logv/sybil) using `go get github.com/logv/sybil` and then set the backend to `sybil` in your snorkel config. 
+Sybil is a custom backend written for snorkel and append only instrumentation. To use sybil, install sybil from [its github repo](http://github.com/logv/sybil) using `go get github.com/logv/sybil` and then set the backend to `sybil` in your snorkel config. 
 
 
 ### Why use postgres vs. mongo vs. something else?
