@@ -1,4 +1,4 @@
-Snorkel is actually a querybuilder for various backends. As long a DB supports
+Snorkel is actually a querybuilder for various backends. As long as a DB supports
 filtering and 3 main query types: raw samples, group by string and group by
 integer, snorkel can run queries against it (snorkel just needs to be shown how)
 
