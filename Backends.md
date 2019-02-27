@@ -1,4 +1,4 @@
-Snorkel is in essence a querybuilder for sybil - a NoSQL style OLAP. Sybil is a custom backend written for snorkel and append only instrumentation. When installing snorkel from pypi, sybil will get installed as well. 
+Snorkel is in essence a query builder for sybil - a NoSQL style OLAP. Sybil is a custom backend written for snorkel and append only instrumentation. When installing snorkel from pypi, sybil will get installed as well. 
 
 
 ### Backend History
