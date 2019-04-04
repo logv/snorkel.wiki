@@ -6,4 +6,4 @@ Snorkel is a web based query builder and visualization UI that works on top of p
 
 * [[Installation|Installation]]
 * [[Usage Guide|Guide]]
-* [Screenshots](https://snorkel.logv.org/tour)
+* [Screenshots](https://github.com/logv/snorkel/tree/slite/src/static/images/screens)
