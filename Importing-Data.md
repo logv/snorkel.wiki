@@ -31,13 +31,3 @@
           },
         }
       ])});
-
-### UDP
-
-If HTTP protocol is too expensive, UDP is also viable. in snorkel's config, a UDP port can be supplied that snorkel will listen for JSON samples on. 
-
-TODO: provide example UDP logging
-
-### MQ
-
-TODO: explanation and method
