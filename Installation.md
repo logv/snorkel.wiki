@@ -12,6 +12,11 @@ PORT=2333 snorkel.frontend
 
 The pypi package comes with several binaries in the `snorkel.` prefix, including snorkel.ingest, snorkel.query, snorkel.frontend, snorkel.add_user and snorkel.get_user_token. All of these commands will run out of `~/.local/share/snorkel`, so if you use snorkel.ingest, it will create a new `db` dir in that location. 
 
+If you want to run an instance without any authentication, you can run
+```
+SNORKEL_NO_AUTH=1 snorkel.frontend
+```
+
 ### Ingesting Data
 
 ```
@@ -19,8 +24,6 @@ snorkel.ingest -table <table> < some_data.json
 ```
 
 **Note: Make sure that your data has a `time` field in seconds since the epoch**
-
-
 
 
 ## Custom Configuration
